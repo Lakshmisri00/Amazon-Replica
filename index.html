@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Clone (India)</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">amazon<span>.clone</span></div>
+    <input type="text" placeholder="Search Amazon.in..."/>
+    <div class="cart" onclick="showCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h1>Welcome to Amazon Clone (IN)</h1>
+    <p>Great deals. Fast delivery. ₹ prices.</p>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products" id="product-list">
+    <!-- Products will be inserted by JS -->
+  </section>
+
+  <!-- Cart -->
+  <div class="cart-box" id="cart-box">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="cart-total">₹0</span></p>
+    <button onclick="checkout()">Checkout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
